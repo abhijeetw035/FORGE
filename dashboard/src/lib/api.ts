@@ -288,6 +288,7 @@ export interface FunctionVersionData {
   change_type?: string | null;
   similarity?: number | null;
   complexity: number;
+  lines_of_code?: number | null;
   start_line: number;
   end_line: number;
 }

@@ -409,7 +409,7 @@ export default function HeatmapPage({ params }: PageProps) {
                                 {latest?.complexity?.toFixed(1) ?? '—'}
                               </td>
                               <td className="py-2.5 px-3 text-right text-zinc-400 font-mono text-xs">
-                                {latest?.lines_of_code ?? '—'}
+                                {latest?.lines_of_code ?? (latest ? latest.end_line - latest.start_line : '—')}
                               </td>
                               <td className="py-2.5 px-3 text-right">
                                 {changeTypeBadge(latest?.change_type)}

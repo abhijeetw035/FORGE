@@ -42,6 +42,7 @@ services:
       - "8000:8000"
     volumes:
       - ./api:/app
+      - ./.github:/.github:ro
     environment:
       - DATABASE_URL=postgresql://forge_user:forge_pass@postgres:5432/forge
       - REDIS_URL=redis://redis:6379
